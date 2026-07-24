@@ -1,0 +1,327 @@
+[
+    {
+        "id": 1,
+        "name": "Python Crash Course",
+        "author": "Eric Matthes",
+        "price": 2500,
+        "location": "Rack A-1",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "Atomic Habits",
+        "author": "James Clear",
+        "price": 1800,
+        "location": "Rack A-2",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 3,
+        "name": "The Alchemist",
+        "author": "Paulo Coelho",
+        "price": 1500,
+        "location": "Rack B-1",
+        "category": "Novel",
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "Clean Code",
+        "author": "Robert C. Martin",
+        "price": 2700,
+        "location": "Rack A-3",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 5,
+        "name": "Deep Work",
+        "author": "Cal Newport",
+        "price": 1900,
+        "location": "Rack A-4",
+        "category": "Productivity",
+        "available": true
+    },
+    {
+        "id": 6,
+        "name": "Think and Grow Rich",
+        "author": "Napoleon Hill",
+        "price": 1700,
+        "location": "Rack A-5",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 7,
+        "name": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "price": 2000,
+        "location": "Rack B-2",
+        "category": "Finance",
+        "available": true
+    },
+    {
+        "id": 8,
+        "name": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "price": 3200,
+        "location": "Rack B-3",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 9,
+        "name": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "price": 5000,
+        "location": "Rack B-4",
+        "category": "Computer Science",
+        "available": true
+    },
+    {
+        "id": 10,
+        "name": "Artificial Intelligence",
+        "author": "Stuart Russell",
+        "price": 4800,
+        "location": "Rack C-1",
+        "category": "AI",
+        "available": true
+    },
+    {
+        "id": 11,
+        "name": "Harry Potter and the Sorcerer's Stone",
+        "author": "J. K. Rowling",
+        "price": 2200,
+        "location": "Rack C-2",
+        "category": "Fantasy",
+        "available": true
+    },
+    {
+        "id": 12,
+        "name": "Harry Potter and the Chamber of Secrets",
+        "author": "J. K. Rowling",
+        "price": 2200,
+        "location": "Rack C-3",
+        "category": "Fantasy",
+        "available": true
+    },
+    {
+        "id": 13,
+        "name": "The Hobbit",
+        "author": "J. R. R. Tolkien",
+        "price": 2400,
+        "location": "Rack C-4",
+        "category": "Fantasy",
+        "available": true
+    },
+    {
+        "id": 14,
+        "name": "The Lord of the Rings",
+        "author": "J. R. R. Tolkien",
+        "price": 4500,
+        "location": "Rack C-5",
+        "category": "Fantasy",
+        "available": true
+    },
+    {
+        "id": 15,
+        "name": "1984",
+        "author": "George Orwell",
+        "price": 1800,
+        "location": "Rack D-1",
+        "category": "Novel",
+        "available": true
+    },
+    {
+        "id": 16,
+        "name": "Animal Farm",
+        "author": "George Orwell",
+        "price": 1400,
+        "location": "Rack D-2",
+        "category": "Novel",
+        "available": true
+    },
+    {
+        "id": 17,
+        "name": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "price": 1600,
+        "location": "Rack D-3",
+        "category": "Classic",
+        "available": true
+    },
+    {
+        "id": 18,
+        "name": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "price": 1700,
+        "location": "Rack D-4",
+        "category": "Classic",
+        "available": true
+    },
+    {
+        "id": 19,
+        "name": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "price": 1600,
+        "location": "Rack D-5",
+        "category": "Classic",
+        "available": true
+    },
+    {
+        "id": 20,
+        "name": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "price": 2100,
+        "location": "Rack E-1",
+        "category": "Finance",
+        "available": true
+    },
+    {
+        "id": 21,
+        "name": "Zero to One",
+        "author": "Peter Thiel",
+        "price": 1900,
+        "location": "Rack E-2",
+        "category": "Business",
+        "available": true
+    },
+    {
+        "id": 22,
+        "name": "The Lean Startup",
+        "author": "Eric Ries",
+        "price": 2100,
+        "location": "Rack E-3",
+        "category": "Business",
+        "available": true
+    },
+    {
+        "id": 23,
+        "name": "Start With Why",
+        "author": "Simon Sinek",
+        "price": 1800,
+        "location": "Rack E-4",
+        "category": "Leadership",
+        "available": true
+    },
+    {
+        "id": 24,
+        "name": "Leaders Eat Last",
+        "author": "Simon Sinek",
+        "price": 1900,
+        "location": "Rack E-5",
+        "category": "Leadership",
+        "available": true
+    },
+    {
+        "id": 25,
+        "name": "The Power of Habit",
+        "author": "Charles Duhigg",
+        "price": 2000,
+        "location": "Rack F-1",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 26,
+        "name": "Can't Hurt Me",
+        "author": "David Goggins",
+        "price": 2300,
+        "location": "Rack F-2",
+        "category": "Motivation",
+        "available": true
+    },
+    {
+        "id": 27,
+        "name": "Ikigai",
+        "author": "Hector Garcia",
+        "price": 1800,
+        "location": "Rack F-3",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 28,
+        "name": "The 7 Habits of Highly Effective People",
+        "author": "Stephen Covey",
+        "price": 2400,
+        "location": "Rack F-4",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 29,
+        "name": "The Intelligent Investor",
+        "author": "Benjamin Graham",
+        "price": 3200,
+        "location": "Rack F-5",
+        "category": "Finance",
+        "available": true
+    },
+    {
+        "id": 30,
+        "name": "Think Like a Monk",
+        "author": "Jay Shetty",
+        "price": 2000,
+        "location": "Rack G-1",
+        "category": "Self Help",
+        "available": true
+    },
+    {
+        "id": 31,
+        "name": "C Programming Language",
+        "author": "Brian Kernighan",
+        "price": 2500,
+        "location": "Rack G-2",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 32,
+        "name": "Learning Java",
+        "author": "Patrick Niemeyer",
+        "price": 2600,
+        "location": "Rack G-3",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 33,
+        "name": "Head First Java",
+        "author": "Kathy Sierra",
+        "price": 2800,
+        "location": "Rack G-4",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 34,
+        "name": "Learning SQL",
+        "author": "Alan Beaulieu",
+        "price": 2400,
+        "location": "Rack G-5",
+        "category": "Database",
+        "available": true
+    },
+    {
+        "id": 35,
+        "name": "Fluent Python",
+        "author": "Luciano Ramalho",
+        "price": 4200,
+        "location": "Rack H-1",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "id": 36,
+        "name": "Python for Data Analysis",
+        "author": "Wes McKinney",
+        "price": 3900,
+        "location": "Rack H-2",
+        "category": "Data Science",
+        "available": true
+    }
+
+]
