@@ -45,19 +45,22 @@ Available: {book['available']}
     try:
 
         response = client.chat.completions.create(
-            model="openrouter/free",
-            max_tokens=500,
-            messages=[
+           model="openai/gpt-oss-20b:free",
+           max_tokens=500,
+           messages=[
                 {
-                    "role": "system",
-                    "content": "You are a helpful AI Library Assistant."
+                     "role": "system",
+                     "content": "You are a helpful AI Library Assistant."
                 },
                 {
-                    "role": "user",
-                    "content": question
+        
+                  "role": "user",
+                  "content": question
                 }
-            ]
-        )
+
+    
+         ]
+)
 
         return response.choices[0].message.content
 
@@ -84,3 +87,8 @@ if __name__ == "__main__":
         print("\nAI:")
         print(answer)
         print("-" * 50)
+
+
+
+
+        

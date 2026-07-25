@@ -1,4 +1,6 @@
 import streamlit as st
+
+st.write("Secret length:", len(st.secrets["OPENROUTER_API_KEY"]))
 from search_engine import SearchEngine
 from explain import explain_book
 from evaluation import Evaluation
