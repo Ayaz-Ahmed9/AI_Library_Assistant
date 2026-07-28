@@ -7,6 +7,10 @@ class SearchEngine:
         self.db = BookDatabase()
         self.books = self.db.get_all_books()
 
+    # NEW: Get All Books
+    def get_all_books(self):
+        return self.books
+
     # Search by Book Name
     def search_by_name(self, name):
 
@@ -75,6 +79,7 @@ if __name__ == "__main__":
         print("3. Search by Category")
         print("4. Search by Price")
         print("5. Search by Location")
+        print("6. Show All Books")
         print("0. Exit")
 
         choice = input("\nEnter your choice: ")
@@ -93,6 +98,9 @@ if __name__ == "__main__":
 
         elif choice == "5":
             books = search.search_by_location(input("Enter Location: "))
+
+        elif choice == "6":
+            books = search.get_all_books()
 
         elif choice == "0":
             print("Thank you for using AI Library Assistant!")
